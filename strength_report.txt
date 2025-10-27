@@ -1,0 +1,16 @@
+
+# Password Strength Report
+
+**Analysis Summary:**  
+After testing multiple passwords with different complexities, the following observations were made:
+
+1. Passwords with a mix of **uppercase, lowercase, numbers, and symbols** scored significantly higher.
+2. Increasing **length beyond 12 characters** drastically improves strength.
+3. Common words or phrases (like "password" or "admin") are detected as weak even if symbols are added.
+4. Replacing letters with numbers (like P@ssw0rd) helps but can still be guessed with dictionary attacks.
+
+**Top Performing Password:**  
+Example: `h@Rdk!2025` — Rated as *very strong* on multiple tools.
+
+**Conclusion:**  
+Strong passwords are complex, long, and unpredictable. Using passphrases or random combinations of words and characters provides maximum security.

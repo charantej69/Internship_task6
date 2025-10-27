@@ -1,0 +1,21 @@
+
+# Common Password Attacks
+
+1. **Brute Force Attack:**  
+   - The attacker tries every possible combination of characters until the correct password is found.  
+   - Mitigation: Use long and complex passwords that increase the total possible combinations.
+
+2. **Dictionary Attack:**  
+   - The attacker uses a list of common words or previously leaked passwords to guess the correct one.  
+   - Mitigation: Avoid real words and predictable substitutions (like "P@ssword1").
+
+3. **Phishing:**  
+   - Trick users into revealing their passwords on fake websites.  
+   - Mitigation: Always check URLs and enable two-factor authentication.
+
+4. **Credential Stuffing:**  
+   - Attackers use leaked username-password pairs from one site to access another.  
+   - Mitigation: Use unique passwords for each account.
+
+**Summary:**  
+Password complexity and uniqueness play a major role in preventing these attacks. Strong passwords greatly increase the time and computing power needed for successful attacks.
